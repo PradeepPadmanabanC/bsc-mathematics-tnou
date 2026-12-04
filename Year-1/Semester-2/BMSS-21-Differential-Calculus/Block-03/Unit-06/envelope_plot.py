@@ -1,3 +1,13 @@
+"""
+Setup:
+    python3 -m venv /tmp/venv
+    source /tmp/venv/bin/activate
+    pip install sympy numpy matplotlib
+
+Run:
+    python envelope_plot.py
+"""
+
 from sympy import symbols, cos, sin, pi, simplify, diff, Rational
 from sympy.plotting import plot_parametric
 

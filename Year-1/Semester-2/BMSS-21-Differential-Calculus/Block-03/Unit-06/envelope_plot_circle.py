@@ -1,3 +1,13 @@
+"""
+Setup:
+    python3 -m venv /tmp/venv
+    source /tmp/venv/bin/activate
+    pip install sympy numpy matplotlib
+
+Run:
+    python envelope_plot_circle.py
+"""
+
 from sympy import symbols, diff, solve, simplify, cos, sin, pi, Eq
 from sympy.plotting import plot_parametric
 
